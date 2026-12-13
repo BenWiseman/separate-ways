@@ -55,6 +55,7 @@ own. Read them in that order.
 |---|---|
 | **1. Separate Ways and the Upside Down** | The fold, the field equations, the matter sector and the tests. 50 pages. `papers/1_separate_ways/` · [doi:10.5281/zenodo.22888119](https://doi.org/10.5281/zenodo.22888119) |
 | **1a. Separate Ways and the Upside Down, version 6** | Paper 1 revised and confined to the dark matter, under a new subtitle: corrected graviton-exchange rates and the dark matter of a CPT-symmetric universe. It corrects a line of published graviton-exchange rates, which count the Standard Model's fermions twice, and bounds the dark-matter mass when there is no inflation. The case with inflation is a separate paper in the same folder, *Upside Down Inflation* (13 pages). Version 5.6 stays in `papers/1_separate_ways/`. 18 pages. `papers/1_separate_ways_v6/` |
+| **1b. Dark matter in a CPT-symmetric universe, version 7** | Paper 1 under a new title: a mass ceiling for every invariant state, and corrected graviton-exchange rates. Every CPT-invariant state makes at least as many particles as the least-excited state, so right-handed-neutrino dark matter that crosses the bang freely weighs at most 491.6 PeV. Version 6 stays beside it. 52 pages. `papers/1_separate_ways_v7/` |
 | **2. Somewhere Over the Horizon** | Where the two halves of a folded universe can touch, why only in four dimensions, and where the classical world comes from. Carries the interior results the first paper cites. 88 pages. `papers/2_over_the_horizon/` · [doi:10.5281/zenodo.23030633](https://doi.org/10.5281/zenodo.23030633) |
 | **3. Road to Nowhere** | A Letter. Where a point can reach its own image on the far side, and why the answer picks out four dimensions. Paper 2 states the result and keeps the extensions; this derives it. 5 pages. `papers/3_road_to_nowhere/` · [doi:10.5281/zenodo.23056601](https://doi.org/10.5281/zenodo.23056601) |
 | **4. What a CPT-symmetric universe adds to the Einstein equation of state** | A Letter. Jacobson's derivation of the field equations run on the fold, and what the fold adds to it. 8 pages. `papers/4_einstein_from_cpt/` |
@@ -67,10 +68,10 @@ actually deposited. Nothing else is in there, and nothing of a paper's is anywhe
 
 Every quantitative claim in the manuscripts is produced by a script in this repository,
 and a checking pass refuses to pass if a quoted number and the script that produces it
-come apart. There are <!--N:calc-->197<!--/N--> such scripts under `checks/calc/`.
+come apart. There are <!--N:calc-->208<!--/N--> such scripts under `checks/calc/`.
 
 <!--N:calcR-->149<!--/N--> of them are R, and not one loads a package, so base R runs them
-all. The remaining <!--N:calcpy-->48<!--/N--> are Python and do use numerical libraries:
+all. The remaining <!--N:calcpy-->59<!--/N--> are Python and do use numerical libraries:
 
 ```bash
 python3 -m pip install -r checks/requirements.txt

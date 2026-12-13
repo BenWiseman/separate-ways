@@ -59,7 +59,7 @@ REFS = {
  "BDOS": 'D. Borah, N. Das, N. Okada, P. Sarmah, "Possible origin of the KM3-230213A neutrino event from dark matter decay," Phys. Rev. D 111 (2025) 123022, arXiv:2503.00097, https://doi.org/10.1103/shsw-mct6.',
  "KolbLong": 'E. W. Kolb, A. J. Long, "Cosmological gravitational particle production and its implications for cosmological relics," Rev. Mod. Phys. 96 (2024) 045005, arXiv:2312.09042, https://doi.org/10.1103/RevModPhys.96.045005.',
  "KT98": 'V. A. Kuzmin, I. I. Tkachev, "Matter creation via vacuum fluctuations in the early universe and observed ultrahigh-energy cosmic ray events," Phys. Rev. D 59 (1999) 123006, hep-ph/9809547, https://doi.org/10.1103/PhysRevD.59.123006.',
- "SWinf": 'B. H. Wiseman, "Upside Down Inflation: dark matter and reheating after a CPT-symmetric bang," preprint, Zenodo (2026).',
+ "SWinf": 'B. H. Wiseman, "Upside Down Inflation: dark matter and reheating after a CPT-symmetric bang," preprint, Zenodo (2026), https://doi.org/10.5281/zenodo.23522600.',
  "code": 'B. H. Wiseman, "Separate Ways and the Upside Down: code, figures and the checking pass," version 6.0 [software], Zenodo (2026), https://doi.org/10.5281/zenodo.23034297.',
 }
 

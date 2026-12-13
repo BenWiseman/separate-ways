@@ -926,7 +926,7 @@ the quoted numbers. They do not test the physical assumptions behind them.
 
 9\. S. Clery, Y. Mambrini, K. A. Olive, S. Verner, "Gravitational portals in the early Universe," Phys. Rev. D 105 (2022) 075005, arXiv:2112.15214, https://doi.org/10.1103/PhysRevD.105.075005.
 
-10\. B. H. Wiseman, "Upside Down Inflation: dark matter and reheating after a CPT-symmetric bang," preprint, Zenodo (2026).
+10\. B. H. Wiseman, "Upside Down Inflation: dark matter and reheating after a CPT-symmetric bang," preprint, Zenodo (2026), https://doi.org/10.5281/zenodo.23522600.
 
 11\. M. Garny, M. Sandora, M. S. Sloth, "Planckian interacting massive particles as dark matter," Phys. Rev. Lett. 116 (2016) 101302, arXiv:1511.03278, https://doi.org/10.1103/PhysRevLett.116.101302.
 

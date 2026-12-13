@@ -1,0 +1,40 @@
+=== the filled sea against a thermal relic in CLASS: full momentum distributions, no fluid approximation ===
+   dark-matter density Omega h^2 = 0.11976; h = 0.674, omega_b = 0.02237; transfer function against cold dark matter at z = 0
+   5.3 keV relic: transfer function at one half at k = 45.7 /Mpc; the sea's is there too when M = 2.80 keV
+   3.5 keV relic: transfer function at one half at k = 28.0 /Mpc; the sea's is there too when M = 1.85 keV
+   5.3 keV relic, half power (T^2 = 1/2) at k = 32.4 /Mpc: the sea matches at M = 2.67 keV
+   at the relic's quarter mode, k = 66.4 /Mpc, the matched sea's transfer function is 0.62 of the relic's
+   v7_floor.py's kernel, without the particles' gravity, gave 2.81, 1.86 and 2.69 keV: CLASS over the kernel 0.998, 0.995, 0.993
+=== checks ===
+   CLASS's own Omega h^2 for the 18 species run: 0.11981 to 0.11981
+   CLASS's density for every relic and every sea is the target to 0.15 per cent                                 yes
+   the relic through the sea's pipeline (K = 0, one state per spin, trapezoidal momenta) returns 5.298 keV
+   a thermal relic put through the sea's pipeline returns its own mass, 5.3 keV                                 yes
+   with K = 20, 40, 80: 2.833, 2.804, 2.796 keV; with half as many bins again 2.804; with l_max 35 for 17, 2.804
+   the mass moves by under 2 per cent from K = 20 and under 1 per cent to K = 80                                yes
+   it moves by under 0.5 per cent with more momentum bins or more multipoles                                    yes
+   plant: a sea with half the occupation matches at 3.334 keV, 1.189 times the filled sea's; 2^(1/4) = 1.189
+   plant: halving the occupation moves the mass by 2^(1/4), so the match feels the distribution's height        yes
+   CLASS and the kernel agree to 5 per cent                                                                     yes
+   the floor over the relic limit: 2.80/5.3 = 0.529 and 1.85/3.5 = 0.529
+   the floor is the same fraction of either relic limit, about 0.53                                             yes
+=== the plasma's N1 in CLASS, where the plasma makes nearly all the dark matter ===
+   each channel's occupation integrates to one within 2.0e-06; mean q 3.832, 4.106, 3.832 for scalar, fermion and gauge-boson pairs; mixed by their shares of alpha: mean 3.945, rms 4.423
+   each channel's occupation integrates to one                                                                  yes
+   the means are those of v7_plasma_spectrum.py and v7_floor.py: 3.83, 4.11, 3.83; mixed 3.94, rms 4.42         yes
+   plant: with Maxwell-Boltzmann pairs the means would be 4.000, 4.000 and 4.000
+   plant: Maxwell-Boltzmann pairs move every channel's mean by over 1 per cent, so the means feel the statistics yes
+   5.3 keV relic: transfer function at one half at k = 45.7 /Mpc; the plasma's N1 are there too when M = 24.12 keV
+   3.5 keV relic: transfer function at one half at k = 28.0 /Mpc; the plasma's N1 are there too when M = 13.87 keV
+   5.3 keV relic, half power (T^2 = 1/2) at k = 32.4 /Mpc: the plasma's N1 match at M = 23.84 keV
+   v7_floor.py's kernel, without the particles' gravity, gave 24.2 and 13.9 keV: CLASS over the kernel 0.997 and 0.998
+   CLASS's own Omega h^2 for the plasma's runs: 0.11981 to 0.11982
+   CLASS's density for every plasma run is the target to 0.15 per cent                                          yes
+   the relic's own Fermi-Dirac occupation through the plasma's file pipeline: k = 45.698 /Mpc against 45.678, ratio 1.00044
+   plant: the file pipeline returns the relic's own half-mode to 0.3 per cent                                   yes
+   with 160 momentum bins and l_max 25 in place of 90 and 17: 24.122 keV against 24.123
+   the plasma's match moves by under 0.2 per cent with more momentum bins and multipoles                        yes
+   CLASS and the kernel agree to 2 per cent for the plasma's N1                                                 yes
+
+FAILED CHECKS: 0
+exit 0
